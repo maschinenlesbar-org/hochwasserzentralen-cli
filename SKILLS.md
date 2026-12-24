@@ -108,6 +108,5 @@ focused, give it a `description` with concrete trigger phrases, and follow the
 
 ## License
 
-[AGPL-3.0-or-later](LICENSE) © Sebastian Schürmann. See [LICENSING.md](LICENSING.md) for
-the dual-licensing / commercial option. The upstream data is CC BY 4.0 — see
+[AGPL-3.0-or-later](LICENSE) © Sebastian Schürmann. See [LICENSING.md](LICENSING.md). The upstream data is CC BY 4.0 — see
 [DATA_LICENSE.md](DATA_LICENSE.md).

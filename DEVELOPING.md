@@ -786,7 +786,7 @@ npm run serve                        # http://127.0.0.1:4000/hochwasserzentralen
 
 ## License
 
-Dual-licensed under **[AGPL-3.0-or-later](LICENSE)** or a commercial license — see
+Licensed under **[AGPL-3.0-or-later](LICENSE)** — see
 **[LICENSING.md](LICENSING.md)**. This project does **not** accept external code
 contributions; see **[CONTRIBUTING.md](CONTRIBUTING.md)**. The upstream **data**
 is CC BY 4.0 — see **[DATA_LICENSE.md](DATA_LICENSE.md)**.
